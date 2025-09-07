@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Stock Prediction AI Application
 
 A comprehensive Flask web application that uses machine learning models to predict stock prices and analyze market sentiment.
@@ -112,3 +113,7 @@ This application is for educational and research purposes only. Stock prediction
 ## Contact
 
 For questions or support, please open an issue on GitHub.
+=======
+# Stock-Market-Price-Prediction-using-News-Sentiment-Analysis
+Stock price prediction system using Python, NLP, and ML by combining real-time news sentiment with historical data. Deployed on AWS (EC2, S3, Lambda) with a chatbot for insights and Power BI dashboards for real-time trend &amp; sentiment visualization
+>>>>>>> 877931ba2adf599171b0d3bdbdc4facede23814a
