@@ -113,7 +113,6 @@ This application is for educational and research purposes only. Stock prediction
 
 For questions or support, please open an issue on GitHub.
 =======
-# Stock-Market-Price-Prediction-using-News-Sentiment-Analysis
-Stock price prediction system using Python, NLP, and ML by combining real-time news sentiment with historical data. Deployed on AWS (EC2, S3, Lambda) with a chatbot for insights and Power BI dashboards for real-time trend &amp; sentiment visualization
+
 
 
